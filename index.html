@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>DTA Wizard | Data Transformation Analytics</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    background:#0b0b12;color:#fff;line-height:1.6;
+}
+
+header{
+    display:flex;justify-content:space-between;align-items:center;
+    padding:20px 60px;background:#000;border-bottom:1px solid #1d1d2e;
+}
+header img{height:105px}
+header a{color:#b48cff;text-decoration:none;font-weight:bold}
+
+.hero{
+    text-align:center;padding:120px 20px;
+    background:radial-gradient(circle at top,#1a1333,#0b0b12);
+}
+.hero h1{
+    font-size:52px;
+    background:linear-gradient(90deg,#6a5cff,#b48cff);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+.hero p{font-size:22px;color:#cfcfe6;max-width:800px;margin:20px auto}
+.btn{
+    display:inline-block;margin-top:30px;padding:14px 36px;
+    background:linear-gradient(90deg,#6a5cff,#b48cff);
+    color:#fff;text-decoration:none;font-weight:bold;border-radius:6px
+}
+
+section{padding:80px 60px}
+h2{text-align:center;font-size:38px;margin-bottom:40px;color:#b48cff}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#151524;padding:30px;border-radius:10px;
+    border:1px solid #23233a;transition:.3s
+}
+.card:hover{transform:translateY(-6px);border-color:#6a5cff}
+.card h3{color:#8f7cff;margin-bottom:15px}
+
+/* Lead Gen */
+.leadgen{
+    background:linear-gradient(90deg,#1a1333,#151524);
+    text-align:center;
+}
+.leadgen ul{
+    list-style:none;margin-top:25px;font-size:20px;color:#ddd
+}
+.leadgen li{margin:10px 0}
+
+/* Why */
+.why{background:#0f0f18}
+.why .card{text-align:center;padding:40px 25px}
+
+footer{
+    text-align:center;padding:40px;background:#0f0f18;
+    border-top:1px solid #1d1d2e;color:#aaa
+}
+
+@media(max-width:768px){
+    header{padding:20px;flex-direction:column;gap:10px}
+    section{padding:60px 20px}
+    .hero h1{font-size:36px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="logo.png" alt="DTA Wizard Logo">
+    <a href="mailto:sales@dtawizard.com">sales@dtawizard.com</a>
+</header>
+
+<section class="hero">
+    <h1>Data Transformation Analytics</h1>
+    <p>Professional data entry and specialized B2B lead generation services for businesses worldwide.</p>
+    <a href="#contact" class="btn">Get a Free Quote</a>
+</section>
+
+<section id="leadgen" class="leadgen">
+    <h2>B2B Lead Generation — Our Core Expertise</h2>
+    <p style="color:#cfcfe6;font-size:20px;max-width:900px;margin:auto">
+        Highly targeted, manually verified leads to help your sales team reach the right decision makers.
+    </p>
+    <ul>
+        <li>✔ Verified Emails & Phone Numbers</li>
+        <li>✔ Industry, Location & Company Size Targeting</li>
+        <li>✔ Decision Makers & Key Contacts</li>
+        <li>✔ Excel / CRM Ready Format</li>
+        <li>✔ Custom Lead Lists Based on Your Needs</li>
+    </ul>
+    <a href="#contact" class="btn">Request Sample Leads</a>
+</section>
+
+<section id="services">
+    <h2>Other Data Services</h2>
+    <div class="grid">
+        <div class="card"><h3>PDF to Excel</h3><p>Structured Excel sheets from complex PDFs.</p></div>
+        <div class="card"><h3>Images to Excel</h3><p>Extract data from images into spreadsheets.</p></div>
+        <div class="card"><h3>Word to Excel</h3><p>Organize Word data into Excel format.</p></div>
+        <div class="card"><h3>Excel to CRM</h3><p>Clean data uploads into CRM systems.</p></div>
+        <div class="card"><h3>Bulk Data Entry</h3><p>Professional handling of large data entry tasks.</p></div>
+    </div>
+</section>
+
+<section id="why" class="why">
+    <h2>Why Choose DTA Wizard?</h2>
+    <div class="grid">
+        <div class="card"><h3>99% Accuracy</h3><p>Strict quality checks to ensure error-free data delivery.</p></div>
+        <div class="card"><h3>Fast Turnaround</h3><p>Quick project completion without compromising quality.</p></div>
+        <div class="card"><h3>Data Security</h3><p>Complete confidentiality and safe data handling practices.</p></div>
+        <div class="card"><h3>Cost Effective</h3><p>Affordable pricing for startups, agencies, and enterprises.</p></div>
+    </div>
+</section>
+
+<section id="contact" style="background:#151524;">
+    <h2>Request Sample Leads / Get a Quote</h2>
+
+    <form action="mailto:sales@dtawizard.com" method="post" enctype="text/plain" style="max-width:700px;margin:40px auto;text-align:left;">
+        
+        <label>Your Name</label><br>
+        <input type="text" name="Name" required style="width:100%;padding:12px;margin:8px 0 20px;background:#0f0f18;border:1px solid #333;color:#fff;border-radius:6px">
+
+        <label>Company Name</label><br>
+        <input type="text" name="Company" required style="width:100%;padding:12px;margin:8px 0 20px;background:#0f0f18;border:1px solid #333;color:#fff;border-radius:6px">
+
+        <label>Email</label><br>
+        <input type="email" name="Email" required style="width:100%;padding:12px;margin:8px 0 20px;background:#0f0f18;border:1px solid #333;color:#fff;border-radius:6px">
+
+        <label>What do you need?</label><br>
+        <textarea name="Requirement" rows="5" required style="width:100%;padding:12px;margin:8px 0 20px;background:#0f0f18;border:1px solid #333;color:#fff;border-radius:6px"></textarea>
+
+        <button type="submit" class="btn">Submit Request</button>
+    </form>
+</section>
+
+<footer>
+    © 2026 DTA Wizard — Data Entry & Lead Generation Services<br>
+    sales@dtawizard.com
+</footer>
+
+</body>
+</html>
